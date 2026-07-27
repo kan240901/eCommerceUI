@@ -1,23 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+import Navigation from './customer/components/Navigation';
+import ProductPage from './customer/components/ProductDetail/ProductPage';
+import HomePage from './customer/Pages/HomePage/HomePage';
+import ProductDetails from './customer/components/ProductDetail/ProductDetails.js';
+import CartPage from './customer/components/CartPage.js';
+import CheckOut from './customer/components/CheckOut.js/CheckOut.js';
+import OrderHistory from './customer/components/OrderHistory.js';
+import OrderDetail from './customer/components/OrderDetail.js';
+import CoustomerRoutes from './Routes/CustomerRoutes.js';
+import {Route,Routes} from 'react-router-dom'
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <Routes>
+        <Route path='/*' element ={<CoustomerRoutes/>}></Route>
+      </Routes>
+      {/* <Navigation /> */}
+      {/* <ProductPage/> */}
+      {/* <HomePage/> */}
+      {/* <ProductDetails/> */}
+      {/* <CartPage/> */}
+      {/* <CheckOut/> */}
+      {/* <OrderHistory/> */}
+      {/* <OrderDetail/> */}
     </div>
   );
 }
